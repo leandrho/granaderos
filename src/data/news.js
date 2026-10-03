@@ -413,7 +413,7 @@ export const news = [
         description: "\n#VamosGranaderos #FútbolJuvenil #GranaderosEnAcción",
         img: ["/assets/images/noticias/2026-09-23-01.jpeg"],
         date: "23 de Septiembre del 2026",
-        priority: 1,
+        priority: 2,
         links: [],
         tags: []
     },
@@ -441,12 +441,45 @@ export const news = [
     },
     { 
         id: 239,
-        title: "Categoria 2010  ⚽⚽",
+        title: "Categoria 2012  ⚽⚽",
         brief: "",
         description: "\n#VamosGranaderos #FútbolJuvenil #GranaderosEnAcción",
         img: ["/assets/images/noticias/2026-09-23-04.jpeg"],
         date: "23 de Septiembre del 2026",
         priority: 2,
+        links: [],
+        tags: []
+    },
+     { 
+        id: 240,
+        title: "Categoria 2010  ⚽⚽",
+        brief: "",
+        description: "\n#VamosGranaderos #FútbolJuvenil #GranaderosEnAcción",
+        img: ["/assets/images/noticias/2026-10-02-01.jpeg"],
+        date: "02 de Octubre del 2026",
+        priority: 2,
+        links: [],
+        tags: []
+    },
+    { 
+        id: 241,
+        title: "Escuelita de fútbol promocional - Encuentro  ⚽⚽",
+        brief: "",
+        description: "\n#VamosGranaderos #FútbolJuvenil #GranaderosEnAcción",
+        img: ["/assets/images/noticias/2026-10-02-02.jpeg"],
+        date: "02 de Octubre del 2026",
+        priority: 2,
+        links: [],
+        tags: []
+    },
+    { 
+        id: 242,
+        title: "Categoria 2015  ⚽⚽",
+        brief: "",
+        description: "\n#VamosGranaderos #FútbolJuvenil #GranaderosEnAcción",
+        img: ["/assets/images/noticias/2026-10-02-03.jpeg"],
+        date: "02 de Octubre del 2026",
+        priority: 1,
         links: [],
         tags: []
     },
